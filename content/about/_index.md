@@ -266,6 +266,10 @@ type: page
 
 <div class="pf-quals">
   <div class="pf-qual">
+    <div class="pf-qual-year">2026</div>
+    <div class="pf-qual-name">Medical Information Basic Knowledge Examination</div>
+  </div>
+  <div class="pf-qual">
     <div class="pf-qual-year">2022</div>
     <div class="pf-qual-name">AWS Certified Solutions Architect – Associate (AWS SAA)</div>
   </div>
@@ -275,7 +279,7 @@ type: page
   </div>
   <div class="pf-qual">
     <div class="pf-qual-year">2018</div>
-    <div class="pf-qual-name">Information Technology Passport Examination (IPA FE)</div>
+    <div class="pf-qual-name">Fundamental Information Technology Engineer Examination (IPA FE)</div>
   </div>
 </div>
 
