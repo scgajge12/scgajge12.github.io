@@ -78,6 +78,17 @@ Profiles, platform standing and notable milestones across the bug bounty platfor
   </dl>
 </div>
 
+<div class="pf-platform">
+  <div class="pf-platform-header">
+    <h3 class="pf-platform-name">Google VRP</h3>
+    <span class="pf-platform-since">Since 2026/11</span>
+  </div>
+  <div class="pf-platform-kind">Vendor Vulnerability Reward Program</div>
+  <dl>
+    <dt>First report</dt><dd>Accepted (Dec.2026)</dd>
+  </dl>
+</div>
+
 </div>
 
 ## Intigriti Milestones
