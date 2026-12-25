@@ -5,8 +5,8 @@ description: "Yuta Morioka (morioka12) — Security Engineer, Bug Bounty Hunter 
 
 <div class="pf-stats">
   <div class="pf-stat">
-    <span class="pf-stat-value">15+</span>
-    <span class="pf-stat-label">CVE IDs Disclosed</span>
+    <span class="pf-stat-value">100+</span>
+    <span class="pf-stat-label">Vulnerabilities Reported</span>
   </div>
   <div class="pf-stat">
     <span class="pf-stat-value">3</span>
